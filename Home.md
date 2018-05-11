@@ -16,3 +16,4 @@ Servo Motor
 ### Overview
 [[https://github.com/ShifanLuo/ECE387-Individual-Final/blob/master/Radar.jpg]]
 ### Radar Graph
+[[https://github.com/ShifanLuo/ECE387-Individual-Final/blob/master/RadarGraph.PNG]]
