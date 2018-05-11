@@ -1,1 +1,1 @@
-asd
+[[https://github.com/ShifanLuo/ECE387-Individual-Final/blob/master/Schematic.PNG]]
