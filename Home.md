@@ -14,4 +14,4 @@ Wires
 Servo Motor
 
 ### Overview
-
+ECE387-Individual-Final/Radar.jpg
