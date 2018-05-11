@@ -14,4 +14,4 @@ Wires
 Servo Motor
 
 ### Overview
-ECE387-Individual-Final/Radar.jpg
+[[https://github.com/ShifanLuo/ECE387-Individual-Final/blob/master/Radar.jpg]]
